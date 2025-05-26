@@ -37,4 +37,7 @@ jobs:
       - name: Run Maven Tests
         working-directory: joblisting
         run: mvn test
-        
+
+      - name: Run JaCoCo for Test Coverage
+        working-directory: joblisting/joblisting
+        run: mvn jacoco:report
