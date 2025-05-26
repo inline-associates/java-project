@@ -47,3 +47,10 @@ jobs:
         with:
           name: jacoco-coverage-report
           path: joblisting/target/site/jacoco/index.html
+
+      - name: Run SpotBugs SAST Security Scan
+        working-directory: joblisting/joblisting
+        run: |
+          mvn com.github.spotbugs:spotbugs-maven-plugin:check
+          mvn com.github.spotbugs:spotbugs-maven-plugin:spotbugs
+        continue-on-error: true
