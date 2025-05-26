@@ -29,3 +29,7 @@ jobs:
           key: ${{ runner.os }}-maven-${{ hashFiles('**/pom.xml') }}
           restore-keys: |
             ${{ runner.os }}-maven-
+
+      - name: Format Code with Spotless
+        working-directory: joblisting
+        run: mvn spotless:apply
