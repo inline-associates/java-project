@@ -53,4 +53,3 @@ jobs:
         run: |
           mvn com.github.spotbugs:spotbugs-maven-plugin:check
           mvn com.github.spotbugs:spotbugs-maven-plugin:spotbugs
-        continue-on-error: true
