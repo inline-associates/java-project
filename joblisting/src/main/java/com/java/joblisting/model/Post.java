@@ -9,7 +9,7 @@ public class Post {
     private String profile;
     private String desc;
     private int exp;
-    private String techs[];
+    private String[] techs;
 
     public Post() {
     }
@@ -39,11 +39,11 @@ public class Post {
     }
 
     public String[] getTechs() {
-        return techs;
+        return techs == null ? null : Arrays.copyOf(techs, techs.length);
     }
 
     public void setTechs(String[] techs) {
-        this.techs = techs;
+        this.techs = techs == null ? null : Arrays.copyOf(techs, techs.length);
     }
 
     @Override
