@@ -33,3 +33,8 @@ jobs:
       - name: Format Code with Spotless
         working-directory: joblisting
         run: mvn spotless:apply
+
+      - name: Run Maven Tests
+        working-directory: joblisting
+        run: mvn test
+        
